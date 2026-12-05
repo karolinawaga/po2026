@@ -114,3 +114,7 @@ Kamil Gawęda, Jakub Czupryna
 
 52) Symulator Lotniska Kraków - Balice
 Wojciech Młynarczyk, Wojciech Trzyna
+
+53) Symulator Kawiarni: Model obsługi zróżnicowanych profili klientów, komponowania napojów, zużycia składników i strategii pracy baristów w godzinach szczytu.
+Aleksandra Matus, Karolina Waga
+Aleksandra Matus, Karolina Waga
