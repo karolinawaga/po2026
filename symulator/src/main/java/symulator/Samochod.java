@@ -43,6 +43,28 @@ public class Samochod extends Thread {
             skrzynia.zerujBieg();
         }
     }
+    public SkrzyniaBiegow getSkrzynia() {
+        return skrzynia;
+    }
+    public Silnik getSilnik() {
+        return silnik;
+    }
+    public Sprzeglo getSprzeglo() {
+        return sprzeglo;
+    }
+    public String getNrSamochodu() {
+        return NrSamochodu;
+    }
+    public String getModel() {
+        return model;
+    }
+    public boolean isStanWlaczenia() {
+        return stanWlaczenia;
+    }
+    @Override
+    public String toString() {
+        return model + " (" + NrSamochodu + ")";
+    }
     public void jedzDo(Pozycja nowaPozycja) {
         this.cel = nowaPozycja;
     }
