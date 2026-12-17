@@ -39,11 +39,9 @@ public class Samochod extends Thread {
     public void addListener(SamochodListener l) {
         listeners.add(l);
     }
-
     public void removeListener(SamochodListener l) {
         listeners.remove(l);
     }
-
     private void notifyListeners() {
         for (SamochodListener l : listeners) {
             l.update();

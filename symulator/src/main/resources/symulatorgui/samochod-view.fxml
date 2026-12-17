@@ -16,18 +16,18 @@
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.layout.VBox?>
 
-<!-- Okno symulatora samochodu: tylko wygląd, bez kontrolera i logiki. -->
+<!-- Okno symulatora samochodu tylko wygląd bez kontrolera i logiki -->
 <BorderPane fx:controller="symulatorgui.SamochodController"
             xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml"
             style="-fx-background-color: linear-gradient(to bottom, #e3f2fd, #bbdefb);">
 
-    <!-- GÓRA: tytuł + wybór samochodu -->
+    <!-- gora tytuł wybór samochodu -->
     <top>
         <HBox alignment="CENTER_LEFT" spacing="12"
               style="-fx-background-color: #1e88e5; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 8, 0, 0, 2);">
             <padding><Insets top="10" right="16" bottom="10" left="16"/></padding>
-            <Label text="🚗 Symulator samochodu"
+            <Label text=" Symulator samochodu"
                    style="-fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"/>
             <Pane HBox.hgrow="ALWAYS"/>
             <Label text="Samochód:" style="-fx-text-fill: white; -fx-font-size: 13px;"/>
@@ -50,7 +50,7 @@
                             style="-fx-font-weight: bold; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 6, 0, 0, 2);">
                     <VBox spacing="10" style="-fx-background-color: white;">
                         <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
-                        <!-- tabelka: lewa kolumna = nazwa pola, prawa = wartość -->
+                        <!-- tabelka lewa kolumna = nazwa pola, prawa=wartość -->
                         <GridPane style="-fx-border-color: #90caf9; -fx-border-width: 1; -fx-border-radius: 4;">
                             <columnConstraints>
                                 <ColumnConstraints minWidth="120" prefWidth="120"/>
@@ -90,7 +90,7 @@
                             style="-fx-font-weight: bold; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 6, 0, 0, 2);">
                     <VBox spacing="10" style="-fx-background-color: white;">
                         <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
-                        <!-- tabelka: lewa kolumna = nazwa pola, prawa = wartość -->
+                        <!-- tabelka lewa kolumna =nazwa pola, prawa=wartość -->
                         <GridPane style="-fx-border-color: #90caf9; -fx-border-width: 1; -fx-border-radius: 4;">
                             <columnConstraints>
                                 <ColumnConstraints minWidth="120" prefWidth="120"/>
@@ -126,7 +126,7 @@
                             style="-fx-font-weight: bold; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 6, 0, 0, 2);">
                     <VBox spacing="10" style="-fx-background-color: white;">
                         <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
-                        <!-- tabelka: lewa kolumna = nazwa pola, prawa = wartość -->
+                        <!-- tabelka lewa kolumna = nazwa pola, prawa =wartość -->
                         <GridPane style="-fx-border-color: #90caf9; -fx-border-width: 1; -fx-border-radius: 4;">
                             <columnConstraints>
                                 <ColumnConstraints minWidth="120" prefWidth="120"/>
@@ -150,19 +150,19 @@
                                        style="-fx-background-color: white; -fx-background-radius: 0; -fx-border-color: #90caf9; -fx-border-width: 0 0 0 0;"/>
                         </GridPane>
                         <HBox spacing="8">
-                            <Button fx:id="throttleUpButton" text="⛽ + gazu" onAction="#onThrottleUpButton" maxWidth="Infinity" HBox.hgrow="ALWAYS"
+                            <Button fx:id="throttleUpButton" text=" + gazu" onAction="#onThrottleUpButton" maxWidth="Infinity" HBox.hgrow="ALWAYS"
                                     style="-fx-background-color: #fb8c00; -fx-text-fill: white; -fx-background-radius: 6; -fx-cursor: hand;"/>
-                            <Button fx:id="throttleDownButton" text="🛑 - gazu" onAction="#onThrottleDownButton" maxWidth="Infinity" HBox.hgrow="ALWAYS"
+                            <Button fx:id="throttleDownButton" text="- gazu" onAction="#onThrottleDownButton" maxWidth="Infinity" HBox.hgrow="ALWAYS"
                                     style="-fx-background-color: #8d6e63; -fx-text-fill: white; -fx-background-radius: 6; -fx-cursor: hand;"/>
                         </HBox>
                     </VBox>
                 </TitledPane>
 
-                <TitledPane text="🦶 Sprzęgło" expanded="true"
+                <TitledPane text=" Sprzęgło" expanded="true"
                             style="-fx-font-weight: bold; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 6, 0, 0, 2);">
                     <VBox spacing="10" style="-fx-background-color: white;">
                         <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
-                        <!-- tabelka: lewa kolumna = nazwa pola, prawa = wartość -->
+                        <!-- tabelka lewa kolumna = nazwa pola, prawa = wartość -->
                         <GridPane style="-fx-border-color: #90caf9; -fx-border-width: 1; -fx-border-radius: 4;">
                             <columnConstraints>
                                 <ColumnConstraints minWidth="120" prefWidth="120"/>
@@ -197,11 +197,11 @@
         </ScrollPane>
     </left>
 
-    <!-- ŚRODEK: mapa z ikoną samochodu -->
+    <!-- mapa z ikoną samochodu -->
     <center>
         <VBox spacing="6">
             <padding><Insets top="12" right="12" bottom="12" left="4"/></padding>
-            <Label text="🗺 Mapa" style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #0d47a1;"/>
+            <Label text=" Mapa" style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #0d47a1;"/>
             <Pane fx:id="mapPane" VBox.vgrow="ALWAYS"
                   style="-fx-background-color: #f1f8ff; -fx-background-radius: 12; -fx-border-color: #64b5f6; -fx-border-width: 2; -fx-border-radius: 12; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 8, 0, 0, 2);">
                 <ImageView fx:id="carImageView" fitWidth="80" preserveRatio="true" scaleX="-1" layoutX="30" layoutY="30">
